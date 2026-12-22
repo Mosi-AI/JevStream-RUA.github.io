@@ -879,7 +879,7 @@
     if (e.key === 'Escape') closeMenu();
   });
 
-  const navSections = navLinks.map((link) => $(link.getAttribute('href')));
+  const navSections = navLinks.map((link) => document.getElementById(link.hash.slice(1)));
 
   function updateNavPosition() {
     if (!header) return;
